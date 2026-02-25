@@ -1,40 +1,44 @@
 # Hi, i'm Imani! 👋
 
-**Loading Imani's coding journal… ⏳**
+**📖 Building my coding story, one chapter at a time… ✒️**
 
 ---
 
-## 📖 About Me
+## 🏗️ About Me
 
-I’m a coding apprentice, **6 months into the Road to Hire journey** 🚀.  
-I love **reading**, learning, and exploring new worlds — both in books and in code.  
+My background is primarily in **customer-facing and system-driven roles**, where I learned to navigate complex platforms, solve problems efficiently, and provide actionable solutions.  
 
-Currently, I’m diving into:  
-**HTML, CSS, JavaScript, Node.js, APIs, SQL, Tailwind, and React.**  
+I started my career at **Wells Fargo** in the Business Sales department, assisting business customers while **managing multiple internal systems simultaneously**.  
 
-Outside of coding, I’m a **mom**, a **lifelong learner**, and a **chess enthusiast ♟️**.  
+From there, I joined **Fifth Third Bank** as a Personal Banker, delivering personalized guidance to clients while **rapidly mastering new systems and workflows**.  
+
+Next, I worked for the **City of Charlotte**, helping citizens with city-related issues while **coordinating across multiple platforms and databases** to find solutions.  
+
+I am now a **coding apprentice with Road to Hire**, undergoing a **rigorous training program** that challenges me to learn new technologies and frameworks quickly. This experience has strengthened my **adaptability, problem-solving, and technical skills**, building a strong foundation for a career in software development.  
+
+Outside of coding, I’m a **mom**, a **lifelong learner**, and a **reading and matcha enthusiast 🍵📖**. I enjoy exploring new ideas, taking on challenges, and continuously growing both personally and professionally.  
 
 ---
 
-## ✨ My Coding Journey
+## ✨ Chapters of My Coding Journey
 
-Every skill I learn adds a new chapter to my coding story:
+Each skill I gain adds a new chapter to my coding story:
 
-- **HTML & CSS** – building strong foundations 🏗️  
-- **JavaScript & Node.js** – logic and backend magic ⚡  
-- **React & Tailwind** – crafting dynamic and beautiful UIs 🎨  
-- **SQL & APIs** – connecting data and apps 🌐  
+- **Foundations** – mastering core concepts and technical problem-solving 🏗️  
+- **Frontend** – crafting user-friendly, engaging interfaces 🎨  
+- **Backend & APIs** – connecting systems, data, and functionality 🌐  
+- **Collaboration & Workflow** – using version control, debugging, and teamwork tools ⚡  
 
-**Ongoing chapter:** Always learning, always curious 🌱  
+**Ongoing chapter:** Continuously learning, building, and expanding my technical toolkit 🌱  
 
 ---
 
 ## 📚 Fun Facts
 
-- Reading is my superpower — books fuel my imagination 📖  
-- Chess keeps my strategic thinking sharp ♟️  
-- Coffee + coding = my daily ritual ☕💻  
-- I love discovering new technologies and tackling challenges  
+- Reading fuels my imagination and inspires creativity 📖  
+- Matcha is my daily ritual 🍵  
+- I love exploring new technologies and tackling challenging problems  
+- I enjoy discovering new perspectives and learning from every experience 🌟  
 
 ---
 
@@ -42,4 +46,4 @@ Every skill I learn adds a new chapter to my coding story:
 
 [LinkedIn](https://www.linkedin.com/in/imani-moore-256904365/) | [Portfolio](https://refactoredportfolio.netlify.app/pages/home)  
 
-I enjoy meeting people who love learning, coding, or even just a good story. Feel free to say hi 🙂
+I enjoy meeting people who love learning, coding, or a good story. Feel free to say hi 🙂
