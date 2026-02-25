@@ -1,8 +1,8 @@
-# hi, i'm Imani! 👋
+# Hi, I'm Imani! 👋
 
 **📖 Typing… Building my coding story, one chapter at a time… ✒️**
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=61DAFB&width=600&lines=Hi+there!+I'm+Imani.;Full+Stack+Developer+in+training.;Exploring+new+chapters+every+day...)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=61DAFB&width=600&lines=Hi+there!+I'm+Imani.;Full+Stack+Developer.;Exploring+new+chapters+every+day...)
 
 ---
 
@@ -16,7 +16,7 @@ From there, I joined **Fifth Third Bank** as a Personal Banker, delivering perso
 
 Then, I worked for the **City of Charlotte**, helping citizens with city-related issues while **coordinating across multiple platforms and databases**.  
 
-I am now a **coding apprentice with Road to Hire**, completing a **rigorous full stack program**. This experience has strengthened my **adaptability, problem-solving, and technical skills**, preparing me to build **modern, scalable applications**.  
+I am currently a **coding apprentice with Road to Hire**, completing a **rigorous full stack program** that strengthened my **adaptability, problem-solving, and technical skills**, preparing me to build **modern, scalable applications**.  
 
 Outside of coding, I’m a **mom**, a **lifelong learner**, and a **reading and matcha enthusiast 📖🍵**. I enjoy exploring new ideas, taking on challenges, and continuously growing personally and professionally.  
 
